@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Improving — Desarrollo de software y consultoría</title>
+  <meta name="description" content="Trust Changes Everything. Desarrollo de software, datos, IA/ML, consultoría, formación, nearshore." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR (sticky) ========== -->
+  <header class="nav">
+    <div class="container nav__wrap">
+      <a class="nav__brand" href="#">
+        <img src="img/logo-improving.svg.png" alt="Improving" height="34" />
+      </a>
+
+      <nav class="nav__menu" aria-label="principal">
+        <!-- Item con dropdown -->
+        <div class="dropdown">
+          <button class="dropdown__toggle">Servicios <span class="chev">▾</span></button>
+          <div class="dropdown__menu">
+            <a href="#servicios">Desarrollo</a>
+            <a href="#servicios">Datos e IA</a>
+            <a href="#servicios">Nearshore</a>
+            <a href="#training">Formación</a>
+            <a href="#community">Comunidad</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <button class="dropdown__toggle">Experiencia <span class="chev">▾</span></button>
+          <div class="dropdown__menu">
+            <a href="#experiencia">Casos de éxito</a>
+            <a href="#experiencia">Industrias</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <button class="dropdown__toggle">Socios <span class="chev">▾</span></button>
+          <div class="dropdown__menu">
+            <a href="#partners">Microsoft</a>
+            <a href="#partners">Google Cloud</a>
+            <a href="#partners">AWS</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <button class="dropdown__toggle">Empresa <span class="chev">▾</span></button>
+          <div class="dropdown__menu">
+            <a href="#about">Quiénes somos</a>
+            <a href="#careers">Carreras</a>
+            <a href="#blog">Pensamientos</a>
+          </div>
+        </div>
+
+        <a class="btn btn--pill" href="#contacto">Contáctenos</a>
+        <button class="nav__lang">es</button>
+        <button class="nav__toggle" aria-label="Abrir menú">☰</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== HERO (globo azul) ========== -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow">WHAT WE DO</p>
+        <h1 class="hero__title">
+          <span>Trust</span> <span class="t-green">Changes</span> <span class="t-blue">Everything</span>
+        </h1>
+        <p class="hero__lead">
+          Desarrollo de software y consultoría de confianza
+        </p>
+        <p class="hero__text">
+          Soluciones modernas en ingeniería de software, datos, IA/ML, agilidad y nearshore para impulsar resultados medibles.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#servicios">Ver todos los servicios</a>
+          <a class="btn btn--ghost" href="#contacto">Hablemos</a>
+        </div>
+      </div>
+      <figure class="hero__media">
+        <video autoplay muted loop>
+          <source src="img/hero-globe.mp4" type="video/mp4" />
+        </video>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ========== WHAT WE DO / iconos categorías ========== -->
+  <section id="categorias" class="categories">
+    <div class="container categories__row">
+      <a class="category" href="#servicios"><img src="img/cat-dev.png" alt="Desarrollo"><span>Desarrollo</span></a>
+      <a class="category" href="#servicios"><img src="img/cat-consultoria.png" alt="Consultoría"><span>Consultoría</span></a>
+      <a class="category" href="#servicios"><img src="img/cat-nearshore.png" alt="Subcontratación"><span>Subcontratación</span></a>
+      <a class="category" href="#training"><img src="img/cat-training.png" alt="Formación"><span>Formación</span></a>
+      <a class="category" href="#community"><img src="img/cat-comunidad.png" alt="Comunidad"><span>Comunidad</span></a>
+    </div>
+  </section>
+
+  <!-- ========== SERVICIOS (cards) ========== -->
+  <section id="servicios" class="services">
+    <div class="container">
+      <h3 class="sec__eyebrow">Servicios</h3>
+      <h2 class="sec__title">Tecnología moderna, resultados reales</h2>
+
+      <div class="cards">
+        <article class="card reveal">
+          <img src="img/s-apps.png" class="card__img" alt="Aplicaciones" />
+          <div class="card__body">
+            <h4>Desarrollo de Aplicaciones</h4>
+            <p>Aplicaciones escalables con arquitecturas modernas y prácticas ágiles.</p>
+            <a class="link" href="#">Saber más →</a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <img src="img/s-data.png" class="card__img" alt="Datos e IA" />
+          <div class="card__body">
+            <h4>Datos e IA</h4>
+            <p>Plataformas de datos, MLOps y analítica para decisiones en tiempo real.</p>
+            <a class="link" href="#">Saber más →</a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <img src="img/s-near.png" class="card__img" alt="Nearshore" />
+          <div class="card__body">
+            <h4>Nearshore</h4>
+            <p>Equipos multifuncionales en Guadalajara con eficiencia y velocidad.</p>
+            <a class="link" href="#">Saber más →</a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <img src="img/s-agile.png" class="card__img" alt="Formación y coaching" />
+          <div class="card__body">
+            <h4>Formación & Coaching</h4>
+            <p>PSM, PSPO, TDD, liderazgo ágil y más programas de capacitación.</p>
+            <a class="link" href="#">Saber más →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== AVISO MangoChango ========== -->
+  <section class="banner-info">
+    <div class="container banner-info__inner">
+      <img src="img/MangoChango-Banner.png" alt="MangoChango is joining Improving" />
+      <p class="banner-info__text">
+        We are thrilled to announce our acquisition of MangoChango, a custom software development and product engineering company in Guatemala.
+      </p>
+      <a href="#" class="btn btn--primary">Read More →</a>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCIA EN TECNOLOGÍA (texto + tabs AI/Data/Applications) ========== -->
+  <section id="experiencia" class="expertise">
+    <div class="container">
+      <p class="eyebrow">WHERE WE EXCEL</p>
+      <h2 class="sec__title">Nuestra experiencia en tecnología moderna</h2>
+      <p class="lead">
+        En Improving estamos redefiniendo el panorama de los servicios de tecnología moderna...
+      </p>
+
+      <div class="expertise__grid">
+        <aside class="expertise__nav">
+          <button class="tab is-active" data-tab="ai">AI</button>
+          <button class="tab" data-tab="data">Data</button>
+          <button class="tab" data-tab="apps">Applications</button>
+        </aside>
+
+        <div class="expertise__panel is-active" id="panel-ai">
+          <div class="panel__box">
+            <h3>Artificial Intelligence</h3>
+            <ul class="checklist">
+              <li>AI Strategy Assessment</li>
+              <li>Custom AI/ML Solutions</li>
+              <li>GenAI & NLP Solutions</li>
+              <li>Adoption & Transformation</li>
+            </ul>
+            <a class="btn btn--primary" href="#">View All AI Services →</a>
+            <ul class="kpis">
+              <li><strong>100+</strong> AI Consultants</li>
+              <li><strong>150+</strong> AI Projects Delivered</li>
+              <li><strong>10+</strong> Years of AI Experience</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="expertise__panel" id="panel-data">
+          <div class="panel__box">
+            <h3>Data & Analytics</h3>
+            <ul class="checklist">
+              <li>Modern Data Platforms</li>
+              <li>Streaming & Real-time Analytics</li>
+              <li>MLOps & DataOps</li>
+            </ul>
+            <a class="btn btn--primary" href="#">View All Data Services →</a>
+          </div>
+        </div>
+
+        <div class="expertise__panel" id="panel-apps">
+          <div class="panel__box">
+            <h3>Applications Engineering</h3>
+            <ul class="checklist">
+              <li>Modernization & Cloud-native</li>
+              <li>Platform Engineering & DX</li>
+              <li>Quality Engineering</li>
+            </ul>
+            <a class="btn btn--primary" href="#">View All App Services →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PARTNERS ========== -->
+  <section id="partners" class="partners">
+    <div class="container">
+      <p class="eyebrow">OUR PARTNERS</p>
+      <h2 class="sec__title t-center">Our Strategic Technology Partnerships</h2>
+
+      <div class="partner-cards">
+        <div class="partner-card reveal"><img src="img/partner-microsoft.jpg" alt="Microsoft" /></div>
+        <div class="partner-card reveal"><img src="img/partner-google.jpg" alt="Google Cloud" /></div>
+        <div class="partner-card reveal"><img src="img/partner-aws.jpg" alt="AWS" /></div>
+      </div>
+
+      <div class="t-center">
+        <a class="btn btn--primary" href="#">Ver todas las asociaciones</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CODELAUNCH ========== -->
+  <section class="codelaunch">
+    <div class="container">
+      <div class="codelaunch__hero">
+        <img src="img/codelaunch-hero.jpg" alt="CodeLaunch" />
+        <div class="codelaunch__copy">
+          <h3>Accelerate Your Startup at CodeLaunch</h3>
+          <p>Unique startup competition providing free professional software development.</p>
+          <a href="#" class="btn btn--ghost">Más información</a>
+        </div>
+      </div>
+      <!-- podrías agregar más tarjetas si lo deseas -->
+    </div>
+  </section>
+
+  <!-- ========== TRAINING (cards IA/Data/Apps tipo vitrina) ========== -->
+  <section id="training" class="training">
+    <div class="container">
+      <p class="eyebrow">TRAINING</p>
+      <h2 class="sec__title">Oportunidades de formación práctica</h2>
+      <p class="lead">
+        Nuestros entrenadores e instructores certificados ofrecen una variedad de oportunidades de formación...
+      </p>
+
+      <div class="training__cards">
+        <article class="training__card reveal">
+          <img src="img/training-card-ai.png" alt="AI Training" />
+          <h4>Certification Training</h4>
+          <p>PSM, PSPO, PAL-E, etc.</p>
+        </article>
+
+        <article class="training__card reveal">
+          <img src="img/training-card-data.png" alt="Technical Training" />
+          <h4>Technical Training</h4>
+          <p>TDD, DevOps, CI/CD…</p>
+        </article>
+
+        <article class="training__card reveal">
+          <img src="img/training-card-apps.png" alt="Team Training" />
+          <h4>Team Training</h4>
+          <p>Scrum Immersion, Applying Kanban…</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BLOG TEASERS ========== -->
+  <section id="blog" class="blog">
+    <div class="container">
+      <p class="eyebrow">LATEST BLOGS</p>
+      <h2 class="sec__title t-center">Explore Our Latest Thought Leadership</h2>
+
+      <div class="blog__grid">
+        <article class="blog__item reveal">
+          <img src="img/blog-1.png" alt="Post 1">
+          <h5>MODERNIZACIÓN DE APLICACIONES</h5>
+          <h4>Los mitos de Low Code/No Code</h4>
+        </article>
+        <article class="blog__item reveal">
+          <img src="img/blog-2.png" alt="Post 2">
+          <h5>DATOS</h5>
+          <h4>Modernizing ETL Pipelines</h4>
+        </article>
+        <article class="blog__item reveal">
+          <img src="img/blog-3.png" alt="Post 3">
+          <h5>DESARROLLO DE SOFTWARE</h5>
+          <h4>Know Your Developer</h4>
+        </article>
+      </div>
+
+      <div class="blog__cta">
+        <a class="btn btn--primary" href="#">Leer el blog</a>
+        <a class="btn btn--primary" href="#">Leer el blog</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA FINAL AZUL ========== -->
+  <section id="contacto" class="cta">
+    <div class="container">
+      <div class="cta__box">
+        <h3>¿Listo para empezar?</h3>
+        <p>Póngase en contacto con nosotros hoy mismo y construyamos algo grande juntos.</p>
+        <a class="btn btn--primary btn--lg" href="#">Contacte con nosotros</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="img/footer-logo-white.jpg" alt="Improving" height="28" />
+        <p>Improving proporciona consultoría, desarrollo de software y formación a través de altos entornos de confianza.</p>
+        <ul class="socials">
+          <li><a href="#" aria-label="Email">✉️</a></li>
+          <li><a href="#" aria-label="LinkedIn">in</a></li>
+          <li><a href="#" aria-label="X">X</a></li>
+          <li><a href="#" aria-label="Facebook">f</a></li>
+          <li><a href="#" aria-label="Instagram">◎</a></li>
+          <li><a href="#" aria-label="YouTube">▻</a></li>
+          <li><a href="#" aria-label="TikTok">♫</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__cols">
+        <div>
+          <h5>Nuestro trabajo</h5>
+          <a href="#experiencia">Experiencia</a>
+          <a href="#partners">Asociaciones</a>
+        </div>
+        <div>
+          <h5>Servicios</h5>
+          <a href="#servicios">Subcontratación</a>
+          <a href="#servicios">Desarrollo de software</a>
+          <a href="#servicios">Consultoría</a>
+          <a href="#training">Formación y coaching</a>
+          <a href="#community">Comunidad</a>
+        </div>
+        <div>
+          <h5>Quiénes somos</h5>
+          <a href="#about">Quiénes somos</a>
+          <a href="#careers">Empleo</a>
+          <a href="#blog">Pensamientos</a>
+          <a href="#">Diversidad</a>
+        </div>
+        <div>
+          <h5>Contacto</h5>
+          <a href="#">Ubicaciones</a>
+          <a href="#">Kit de prensa</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__legal">© 2025 Improving — Réplica educativa.</div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
